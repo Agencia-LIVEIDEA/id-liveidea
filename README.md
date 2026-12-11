@@ -72,7 +72,7 @@ repositório, confere a versão (`tokens.json` × `CHANGELOG.md`), monta um kit 
   - O plugin leva o `design-system/` da `main` (com as fontes licenciadas): ele faz o papel da cópia do ZIP como
     reserva de fontes e último caso. A conferência da versão continua igual (conector GitHub ou git).
   - O `plugin.json` não tem `version` de propósito: a versão do plugin é o commit, então todo merge vira atualização.
-  - A skill também está no plugin `live-geral` (loja `live-agentes`). Use uma das duas, para não ter a skill repetida.
+  - A loja `live-agentes` também oferece o plugin `id-liveidea`, apontando para este mesmo repositório (`claude plugin install id-liveidea@live-agentes`). É a mesma skill: instale por uma loja só, para não ter a skill repetida.
 - **claude.ai (Configurações > Capacidades > Skills):** rode `bash scripts/package-skill.sh` e envie
   `dist/id-liveidea.zip`. Lá, o acesso ao repositório privado vem do conector GitHub (veja abaixo); sem
   ele, a skill pede o ZIP da `main` e não aplica a marca de memória.
