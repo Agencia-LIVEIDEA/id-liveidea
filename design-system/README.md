@@ -1,8 +1,8 @@
-_Versão 1.2.0 · 11, novembro, 2026. O que mudou em cada versão está na seção Histórico de versões (`CHANGELOG.md`)._
+_Versão 1.3.0 · 11, dezembro, 2026. O que mudou em cada versão está na seção Histórico de versões (`CHANGELOG.md`)._
 
 A LIVEIDEA é uma agência de live marketing de Campinas: eventos corporativos, ativações, festivais e projetos proprietários. A assinatura é **Ideias que ganham vida**. Este sistema sai da apresentação comercial 2027 e vale para tudo o que a agência comunica em nome próprio: a apresentação institucional, as apresentações de projetos para clientes, o site, documentos e redes. Peças de eventos de clientes não usam este sistema: cada evento segue o design system do próprio cliente.
 
-A marca tem dois laranjas, um grafite e um branco quente. A força está na tipografia: um condensado gigante, uma serifa itálica que corta o título no meio e uma sans limpa para o resto.
+A marca tem dois laranjas, um grafite e um branco quente, mais quatro cores secundárias de uso pontual. A força está na tipografia: um condensado gigante, uma serifa itálica que corta o título no meio e uma sans limpa para o resto.
 
 ## Princípios
 
@@ -29,6 +29,24 @@ A marca tem dois laranjas, um grafite e um branco quente. A força está na tipo
 - Texto corrido é sempre `ink` sobre névoa, cinza ou grafite. Sobre laranja ou âmbar, texto corrido vai em grafite.
 - `accent` (laranja) e `accent-number` (âmbar) sobre fundo claro ficam abaixo de 3:1. O deck usa assim só em títulos e números de 52px ou mais, com o rótulo em grafite ao lado. Siga a mesma regra: nunca em texto abaixo de 52px sobre névoa ou cinza.
 - Fios: `rule` (30%) entre linhas de números, `rule-strong` (60%) entre pilares, `rule-on-color` sobre laranja.
+
+### Cores secundárias
+
+Quatro cores para enriquecer a paleta e dar ritmo à comunicação. Funcionam junto com o laranja, nunca no lugar dele: o laranja continua sendo a cor que identifica a LIVEIDEA.
+
+| Token | Hex | CMYK | RGB | Categoria |
+|---|---|---|---|---|
+| `bittersweet` | #FF7660 | 0 / 54 / 62 / 0 | 255, 118, 96 | Cases |
+| `mindaro` | #E2F477 | 7 / 0 / 51 / 4 | 226, 244, 119 | Tendências & Mercado |
+| `periwinkle` | #B9C1FE | 27 / 24 / 0 / 0 | 185, 193, 254 | Bastidores |
+| `blue-crayola` | #0077FF | 100 / 53 / 0 / 0 | 0, 119, 255 | Equipe |
+
+- **Uso pontual.** Em detalhes e contextos específicos: tag de categoria, faixa, marcador, fundo de um bloco, capa de post da categoria. Nunca como fundo de capa da agência, abertura de capítulo ou case inteiro (esses continuam em laranja), nem como cor de texto corrido.
+- **Uma categoria, uma cor.** Os tokens `categoria-cases`, `categoria-tendencias`, `categoria-bastidores` e `categoria-equipe` organizam e diferenciam o conteúdo (redes, site, índices). Não troque a cor de uma categoria nem use a cor de uma categoria em conteúdo de outra.
+- **Uma secundária por peça ou página.** Ela divide espaço com o laranja e os neutros. Duas secundárias juntas só num índice ou legenda que apresente as categorias.
+- **Texto sobre as secundárias.** Grafite sobre `bittersweet` (7,1:1), `mindaro` (15,6:1) e `periwinkle` (10,8:1). Sobre `blue-crayola`, névoa em títulos e rótulos de 24px ou mais (3,7:1) e grafite no texto corrido (4,5:1). Névoa sobre `bittersweet` dá 2,3:1: só em títulos de 60px ou mais, como no laranja.
+- **Secundárias como cor de texto ou fio.** Sobre névoa e cinza, `mindaro` e `periwinkle` somem (1,1 a 1,5:1) e `bittersweet` fica em 2,3:1: nenhuma delas vira texto, ícone ou fio em fundo claro. Sobre grafite, `mindaro`, `periwinkle` e `bittersweet` podem ser texto de destaque; `blue-crayola` só a partir de 24px.
+- **Secundária ao lado do laranja.** `bittersweet` e o laranja quase não se distinguem (1,1:1): não ponha um sobre o outro nem lado a lado sem neutro entre eles.
 
 ## Tipografia
 

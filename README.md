@@ -142,7 +142,7 @@ A skill acompanha o design system em três camadas:
 
 ## Versionamento
 
-Versão atual: **1.2.0** (ver [`design-system/CHANGELOG.md`](design-system/CHANGELOG.md)).
+Versão atual: **1.3.0** (ver [`design-system/CHANGELOG.md`](design-system/CHANGELOG.md)).
 
 - **Semver.** MAJOR quando quem usa precisa mudar o próprio trabalho (token renomeado ou removido, prop removida, componente retirado); MINOR para regra ou componente novo e mudança visual de componente existente; PATCH para correção de texto, exemplo ou prévia.
 - **Toda mudança passa por pull request** numa branch própria. O PR atualiza o `CHANGELOG.md`, a linha de versão no topo do `design-system/README.md`, o `meta.release` do `tokens.json` e o `lastChange` do `design-system.json`.
