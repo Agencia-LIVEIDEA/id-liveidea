@@ -8,6 +8,18 @@ O design system segue versionamento semântico (MAJOR.MINOR.PATCH). A versão va
 
 Cada versão leva uma tag `vX.Y.Z` no commit da `main` e uma linha no `lastChange` do design system publicado.
 
+## 1.3.0 · 11, dezembro, 2026
+
+**Adicionado**
+- Cores secundárias `bittersweet` (#FF7660), `mindaro` (#E2F477), `periwinkle` (#B9C1FE) e `blue-crayola` (#0077FF), com CMYK e RGB do brand book.
+- Tokens de texto sobre as secundárias (`on-bittersweet`, `on-mindaro`, `on-periwinkle`, `on-blue-crayola`) e de categoria de conteúdo (`categoria-cases`, `categoria-tendencias`, `categoria-bastidores`, `categoria-equipe`).
+- Seção "Cores secundárias" no brand book: uso pontual, uma cor por categoria, uma secundária por peça, contraste de texto e fios, bittersweet afastado do laranja.
+
+**Skill**
+- Regras e checklist das secundárias; marcas de borda do PowerPoint com a cor certa sobre fundo secundário.
+
+Origem: página "Cores secundárias" do brand book. Nada muda nas peças existentes.
+
 ## 1.2.0 · 11, novembro, 2026
 
 **Alterado**
